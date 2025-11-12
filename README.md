@@ -7,7 +7,7 @@ The dashboard supports strategic business decisions through clear KPIs and visua
 
 🧠 Key Insights
 
-Total Sales: $12.64M across 3 years (2012–2015)
+Total Sales: $12.64M across 3 years (2020-2023)
 
 Top Segment: Corporate (≈51% of total sales)
 
